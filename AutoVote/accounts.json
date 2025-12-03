@@ -1,0 +1,12 @@
+{
+    "accounts": [
+        {
+            "card_number": "json001",
+            "password": "jsonpass001"
+        },
+        {
+            "card_number": "json002",
+            "password": "jsonpass002"
+        }
+    ]
+}

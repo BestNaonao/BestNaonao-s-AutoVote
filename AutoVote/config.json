@@ -1,0 +1,13 @@
+{
+    "setting_button_pos": [2448, 150],
+    "min_interval": 0.5,
+    "account_input_offset": 50,
+    "max_retries": 10,
+    "login_button_search_region": "bottom",
+    "input_method": "keyboard",
+    "enable_region_selection": true,
+    "region_scroll_count": 4,
+    "pipeline_max_accounts": null,
+    "pipeline_timeout": 3600,
+    "pipeline_wait_between_accounts": 2
+}
